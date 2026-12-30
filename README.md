@@ -1,6 +1,6 @@
 # 82 Bugs Talk Code to generate graphs
 
-Python scripts that generate the charts for the talk "82 Bugs" from a CSV export of the bug list.
+Python scripts that generate the charts for the talk "82 Bugs" from a CSV export of the bug list. The current charts are in [`charts/`](charts).
 
 1. Save the first sheet of `Bugs.xlsx` as `Bugs.csv` in this directory. It needs the columns listed under [CSV format](#csv-format). To try the scripts without your own data, use the synthetic `examples/bugs.csv`.
 2. Run the following code:
@@ -32,6 +32,14 @@ python3 animation.py
 ```
 
 `python3 generate_all.py` runs all of them. Every script reads `Bugs.csv` from the current directory, or the CSV path given as its first argument, for example `python3 generate_all.py examples/bugs.csv`. The SVGs land in the current directory and the GIFs from `animation.py` in `out/`. On a machine without a display, set `MPLBACKEND=Agg`.
+
+To update the published charts, run the scripts from `charts/`:
+
+```bash
+cd charts
+python3 ../generate_all.py ../Bugs.csv
+cd ..
+```
 
 3. Replace the SVGs in the slides
 

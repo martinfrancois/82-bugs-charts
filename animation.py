@@ -158,7 +158,7 @@ def animate_hbar(
     n_months, n_cats = M.shape
 
     # Frame plan: exact first month, then tweens into each next month
-    frames = [(0, 1.0)]
+    frames = [(0, 0.0)]
     for i in range(n_months - 1):
         for s in range(1, steps_per_month + 1):
             frames.append((i, s / steps_per_month))
