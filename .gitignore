@@ -2,9 +2,11 @@
 Bugs.csv
 Bugs.xlsx
 
-# Generated charts
+# Generated charts, except the published ones in charts/
 *.svg
 out/
+!/charts/*.svg
+!/charts/out/
 
 # Python
 venv/
